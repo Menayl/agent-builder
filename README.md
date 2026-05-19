@@ -51,6 +51,7 @@ START → supervisor → analyst ──────┐
 ## Stack
 
 - **LangGraph** — supervisor multi-agent pattern
+- **LangChain** — ChatAnthropic, SystemMessage, HumanMessage
 - **Claude Sonnet** — analyst and architect (reasoning-heavy tasks)
 - **Claude Haiku** — code generator (fast, cost-efficient)
 - **Pydantic** — structured agent specs passed between agents
